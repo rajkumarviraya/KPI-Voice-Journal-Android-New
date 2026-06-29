@@ -1,0 +1,24 @@
+# Samsung S25 / Android 14+ Test Checklist
+
+- [ ] Cold start and restart persistence.
+- [ ] Microphone permission granted, denied and later enabled.
+- [ ] Voice start under one second and manual stop.
+- [ ] Offline speech language pack available.
+- [ ] Manual fallback when recognition is unavailable.
+- [ ] UAE/customer/product/category/time/status extraction.
+- [ ] Description enhancement preserves meaning.
+- [ ] Camera photo and eight-item gallery selection.
+- [ ] Photo caption/category and record deletion cleanup.
+- [ ] Create, edit, duplicate and delete confirmation.
+- [ ] Search and category/status filters.
+- [ ] 5,000-record scrolling and export.
+- [ ] Monthly, quarterly, H1/H2 and custom date filtering.
+- [ ] Default H1 sample profile export.
+- [ ] Import workbook with renamed/reordered/additional headers.
+- [ ] Unknown headers exported blank.
+- [ ] Three activity categories routed to correct sheets.
+- [ ] `.xlsx` opens in Microsoft Excel with filters and frozen header.
+- [ ] WhatsApp, Email, Teams and Files sharing.
+- [ ] Database backup, uninstall/reinstall and restore.
+- [ ] Light/dark mode.
+- [ ] Airplane-mode daily workflow.
